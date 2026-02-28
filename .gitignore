@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+env/
+
+# Tooling
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# Generated artifacts
+models/*.pkl
+outputs/*.png
+outputs/*.json
+outputs/*.txt
+outputs/*.csv
+data/transactions.csv
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
